@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "Snowflake MCP": {
+      "command": "node",
+      "args": ["C:/Users/Tirth Joshi/Desktop/snowflake-mcp-server/index.js"],
+      "cwd": "C:/Users/Tirth Joshi/Desktop/snowflake-mcp-server",
+      "env": {
+        "SNOWFLAKE_ACCOUNT": "UISXTXF-RT52805",
+        "SNOWFLAKE_USER": "TIRTHJ3001",
+        "SNOWFLAKE_PAT": "eyJraWQiOiI1MDI4MDQxMTIwOSIsImFsZyI6IkVTMjU2In0.eyJwIjoiMTk2NDA3ODEyOjE5NjQwNzgxMiIsImlzcyI6IlNGOjEwMjMiLCJleHAiOjE3NjY3MjQzMjV9.gSFu_eEnDFsKZTGYBG5FjzMKBemrVcnWQQycDSHxVQyUk0yz_ez7rn7hryTHqaEEEYKmZWg19hUYwfqqIzzNog",
+        "SNOWFLAKE_WAREHOUSE": "DASH_WH_S",
+        "SNOWFLAKE_DATABASE": "DASH_MCP_DB",
+        "SNOWFLAKE_SCHEMA": "DATA"
+      }
+    }
+  }
+}
